@@ -35,9 +35,13 @@ public class SampleController {
 
 	}
 
-	@GetMapping(value = "/getSample", 
-			produces = { MediaType.APPLICATION_JSON_UTF8_VALUE,
-			MediaType.APPLICATION_XML_VALUE })
+	@GetMapping(
+			value = "/getSample"
+			,produces = { 
+					MediaType.APPLICATION_JSON_UTF8_VALUE
+					,MediaType.APPLICATION_XML_VALUE 
+			}
+	)
 	public SampleVO getSample() {
 
 		return new SampleVO(112, "스타", "로드");
